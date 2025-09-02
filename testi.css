@@ -1,0 +1,200 @@
+/* Import gaya dasar dari index (biar seragam) */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  background: #0b0d10;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  background: url("images/bg.jpg") center/cover no-repeat;
+  filter: brightness(0.35);
+  z-index: -1;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 1rem;
+}
+
+/* Card style */
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+}
+.hero .avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 3px solid #fff;
+}
+.brand {
+  font-family: 'Merriweather', serif;
+  font-size: 1.8rem;
+  margin: 0.5rem 0;
+}
+.subtitle {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* Testimoni Section */
+.testi .section-title {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+}
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+.testi-item {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 1rem;
+  padding: 0.8rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+.testi-item:hover {
+  transform: translateY(-5px);
+}
+.testi-item img {
+  width: 100%;
+  border-radius: 0.8rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.testi-item img:hover {
+  transform: scale(1.05);
+}
+.date {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+.toggle-theme {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-bottom: 0.5rem;
+}
+
+/* Tombol Back */
+.back-btn {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: background 0.3s, transform 0.2s ease;
+  backdrop-filter: blur(5px);
+}
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Modal overlay */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background-color: rgba(0,0,0,0.9);
+  text-align: center;
+  padding-top: 60px;
+}
+
+/* Gambar di modal */
+.modal-content {
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: 10px;
+  animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+  from {transform: scale(0.7);}
+  to {transform: scale(1);}
+}
+
+/* Caption */
+#caption {
+  margin-top: 10px;
+  color: #f1f1f1;
+  font-size: 14px;
+}
+
+/* Tombol close */
+.close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.close:hover {
+  color: #ff4747;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #0b0d10;
+  color: #f0f0f0;
+}
+
+/* Biar elemen ikut adaptasi */
+body.dark .testi-item {
+  background: rgba(255, 255, 255, 0.07);
+  color: #ddd;
+  box-shadow: 0 2px 8px rgba(255,255,255,0.05);
+}
+
+body.dark .date {
+  color: #aaa;
+}
+
+/* Tombol toggle di footer */
+#toggleTheme {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+#toggleTheme:hover {
+  transform: scale(1.2);
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Testimoni - Blaze Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="testi.css" />
+  <link rel="icon" href="assets/icon.png">
+</head>
+<body>
+  <!-- Background -->
+  <div class="bg" role="img" aria-label="Background gaming"></div>
+
+  <main class="container">
+    <!-- Header -->
+    <header class="card hero">
+      <img class="avatar" src="images/blzz.jpeg" alt="Logo Blaze Store" />
+      <h1 class="brand">Testimoni Blaze Store</h1>
+      <p class="subtitle">Bukti transaksi real pelanggan</p>
+      <div class="dots" aria-hidden="true">•••••••••••••••••••</div>
+    </header>
+
+    <!-- Galeri Testimoni -->
+    <a href="index.html" class="back-btn">⬅ Kembali</a>
+
+    <section class="card testi">
+      <h2 class="section-title">📸 Testi Gw disini sebagian bre</h2>
+      <div class="testi-grid" id="testiGrid">
+        <!-- Testimoni akan dimuat otomatis dari JS -->
+      </div>
+    </section>
+
+    <!-- Modal zoom -->
+  <div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg">
+    <div id="caption"></div>
+  </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <button class="toggle-theme" id="toggleTheme">☾</button>
+      <small>© <span id="year"></span> BlazeStore. website created by: blaze</small>
+    </footer>
+  </main>
+
+  <script src="testi.js"></script>
+</body>
+</html>
